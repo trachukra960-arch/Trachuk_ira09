@@ -1,0 +1,11 @@
+def get_string(s, n):
+    if len(s) < n:
+        return s
+    return s[:n]
+for i in range(2):
+    n = int(input())
+    s = input()
+    print(get_string(s, n))
+
+
+

@@ -1,0 +1,7 @@
+def check_point(x, y):
+    return ['NO', 'YES'][0 <= x <= 2 and 0 <= y <= 2]
+t = int(input())
+for i in range(t):
+    x = float(input())
+    y = float(input())
+    print(check_point(x, y))
