@@ -1,0 +1,7 @@
+import re
+def get_users_companies(filename):
+    with open(filename, encoding='utf-8') as f:
+        text = f.read()
+    print(re.findall(r'([\w.+-]+)@([\w-]+)\.[\w.-]+', text))
+get_users_companies('input.txt')
+

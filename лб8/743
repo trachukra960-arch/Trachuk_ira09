@@ -1,0 +1,13 @@
+import re
+while True:
+    try:
+        password = input()
+    except EOFError:
+        break
+
+    if re.fullmatch(r'(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[$#@])[a-zA-Z0-9$#@]{8,12}', password):
+        print("Valid")
+    else:
+        print("Invalid")
+        
+
